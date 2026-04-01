@@ -1,0 +1,25 @@
+{
+  "name": "ts-avancado-projeto-final",
+  "version": "1.0.0",
+  "description": "API Client Type-Safe com Inferência Automática de Tipos",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "check": "tsc --noEmit"
+  },
+  "keywords": [
+    "typescript",
+    "api-client",
+    "type-safe",
+    "generics",
+    "inference",
+    "advanced"
+  ],
+  "author": "DestinoDev",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}
